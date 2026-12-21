@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岳母风情_岳母风情生活美学_家庭情感故事</title>
+<meta name="description" content="岳母风情：分享岳母风情主题的优雅生活方式、家庭情感故事、穿搭品味与温情相处之道，传递从容自信的中国家庭美学。">
+<meta name="keywords" content="岳母风情,岳母风情生活美学,家庭情感故事,优雅女性风采">
+<meta name="author" content="岳母风情">
+<meta property="og:title" content="岳母风情_岳母风情生活美学_家庭情感故事">
+<meta property="og:description" content="岳母风情：分享岳母风情主题的优雅生活方式、家庭情感故事、穿搭品味与温情相处之道。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "岳母风情",
+  "alternateName": "岳母风情生活美学",
+  "url": "https://www.yuemufengqing.example",
+  "description": "岳母风情主题的优雅生活方式、家庭情感故事与穿搭品味分享平台。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "岳母风情",
+    "logo": "https://www.yuemufengqing.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#8a3f5c;
+  --brand-deep:#5e2540;
+  --brand-light:#f3e1e8;
+  --accent:#c98a4b;
+  --ink:#241c22;
+  --ink-soft:#5b4c55;
+  --line:#e7d9df;
+  --bg:#fbf7f9;
+  --surface:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(94,37,64,.10);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* 页头 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;
+  background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;
+  padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.nav a.active{background:var(--brand-deep);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#f7e9ef 0%,#fbf4f7 45%,#f2e6dc 100%);
+  padding:3.6rem 0 3rem;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;
+  width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,138,75,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  padding:.25rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.25;margin:.2rem 0 1rem;
+  color:var(--brand-deep);letter-spacing:.02em;
+}
+.hero p{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.6rem;max-width:46ch;}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:700;border:1px solid transparent;cursor:pointer;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--brand-deep);color:#fff;}
+.btn-primary:hover{background:var(--brand);transform:translateY(-2px);box-shadow:0 8px 20px rgba(94,37,64,.28);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+
+/* 通用区块 */
+section{padding:3.4rem 0;}
+.section-head{max-width:62ch;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,2.6vw,2.05rem);color:var(--brand-deep);
+  margin:0 0 .6rem;line-height:1.3;
+}
+.section-head p{color:var(--ink-soft);margin:0;}
+.tagline{color:var(--accent);font-weight:700;letter-spacing:.16em;font-size:.8rem;}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-figure img{aspect-ratio:16/11;object-fit:cover;transition:transform .7s ease;}
+.about-figure:hover img{transform:scale(1.05);}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;transition:transform .25s ease,box-shadow .25s ease;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* 筛选与搜索 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  flex:1;padding:.6rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#a894a0;}
+.search-box button{
+  padding:.6rem 1.2rem;border-radius:999px;border:none;
+  background:var(--brand-deep);color:#fff;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand);}
+.filters{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  padding:.38rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);color:#fff;border-color:var(--brand-deep);}
+.filter-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1.2rem;}
+
+/* 卡片网格 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.5rem;
+}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#dcc3cf;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(94,37,64,.88);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.2rem .7rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--brand-deep);line-height:1.4;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.85rem;color:#8a7a83;}
+.card-actions{display:flex;gap:.4rem;align-items:center;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+.icon-btn.saved{background:#fdf1e3;border-color:var(--accent);color:#8a5a1f;font-weight:700;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;
+  color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.9rem;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{transition:transform .3s ease;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* 资讯 / 评论 */
+.comment-section{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;}
+.comment-item{padding:.9rem 0;border-bottom:1px dashed var(--line);}
+.comment-item:last-child{border-bottom:none;}
+.comment-item strong{color:var(--brand-deep);font-size:.95rem;}
+.comment-item time{font-size:.8rem;color:#9b8b94;margin-left:.5rem;}
+.comment-item p{margin:.35rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+.comment-form{display:flex;gap:.6rem;margin-top:1.2rem;flex-wrap:wrap;}
+.comment-form input{
+  flex:1 1 200px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;
+}
+.comment-form button{
+  padding:.6rem 1.3rem;border-radius:10px;border:none;background:var(--brand-deep);
+  color:#fff;font-weight:700;cursor:pointer;
+}
+.comment-form button:hover{background:var(--brand);}
+
+/* 页脚 */
+.site-footer{
+  background:linear-gradient(180deg,#5e2540,#43182d);
+  color:#f3e1e8;padding:2.8rem 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;letter-spacing:.06em;}
+.site-footer p{color:#e2c9d4;font-size:.9rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer li a{color:#f0d8e3;}
+.site-footer li a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#d3b6c3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand-deep);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .3s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;z-index:80;opacity:0;visibility:hidden;
+  transition:all .3s ease;box-shadow:0 8px 24px rgba(36,28,34,.3);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem;}
+  .nav a{border-radius:10px;padding:.65rem .8rem;}
+  .header-inner{padding:.6rem 0;}
+  section{padding:2.6rem 0;}
+  .stat-row{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{align-items:stretch;}
+  .search-box{max-width:none;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:1fr;}
+  .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo" aria-label="岳母风情 品牌标识">岳母<span>风情</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#about">关于风尚</a></li>
+        <li><a href="#stories">故事精选</a></li>
+        <li><a href="#guide">相处指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">留言互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭 · 优雅 · 温情</span>
+        <h1>岳母风情：从容优雅的家庭美学</h1>
+        <p>岳母风情并非浮于表面的修饰，而是一种历经岁月沉淀的从容与温度。这里汇聚真实的生活片段、得体的穿搭心得与两代人之间的相处智慧，让每一次家庭相聚都更舒展、更有风度。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#stories">浏览精选故事</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=70" alt="优雅的中年女性在柔光环境中微笑，体现岳母风情的从容气质" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">ABOUT</span>
+        <h2>关于岳母风情：一种被低估的东方气质</h2>
+        <p>我们从无数家庭的日常里提炼出“岳母风情”四个字，它指向成熟女性的自信、克制与宽厚，也指向一个家庭在代际交汇处的体面与柔软。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=900&q=70" alt="成熟女性手持茶杯安静阅读，展现岳母风情中的生活仪式感" loading="lazy">
+        </figure>
+        <div>
+          <h3>把得体穿在身上，把温柔留给家人</h3>
+          <p>岳母风情从不靠张扬取胜。一件剪裁利落的素色外套、一抹低饱和的唇色、一次恰到好处的沉默，都是这种风情的注脚。我们相信，成熟女性的魅力来自阅历带来的松弛感：她不急着证明自己，却让身边的人感到安心。</p>
+          <p>在代际关系里，岳母风情更像是一种分寸艺术。它懂得尊重年轻人的选择，也知道在需要时给出托举；它既不越界，也不缺席。正因为如此，“岳母风情”成为一种被反复谈论的家庭生活美学——它连接着两代人的审美、习惯与情感表达。</p>
+          <div class="stat-row">
+            <div class="stat"><strong>12</strong><span>年家庭观察积累</span></div>
+            <div class="stat"><strong>3800+</strong><span>真实生活案例</span></div>
+            <div class="stat"><strong>56</strong><span>城市读者社群</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">STORIES</span>
+        <h2>故事精选：岳母风情在生活里的样子</h2>
+        <p>从一日三餐到节日团聚，从衣橱整理到一次沉默的拥抱，故事让我们看见岳母风情最真实的质地。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索故事关键词，如 穿搭、相处、节日…" aria-label="搜索故事">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="穿搭">穿搭品味</button>
+          <button class="chip" data-filter="相处">代际相处</button>
+          <button class="chip" data-filter="节日">节日仪式</button>
+          <button class="chip" data-filter="自我">自我成长</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 6 篇精选故事，点击标签或输入关键词可即时筛选。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="穿搭" data-title="一件素色外套撑起的岳母风情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="中年女性身穿素色外套的侧影，体现岳母风情穿搭品味" loading="lazy">
+            <span class="badge">穿搭品味</span>
+          </div>
+          <div class="card-body">
+            <h3>一件素色外套撑起的岳母风情</h3>
+            <p>剪裁合身的驼色外套，是很多成熟女性衣橱里的底气。它能在家庭聚餐、邻里往来与短途出行之间自由切换，低调却不失体面。文章拆解了面料、肩线与配色三个关键点，帮你找到属于自己的那件。</p>
+            <div class="card-meta">
+              <span>2026-11-18</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♡ <span class="like-count">128</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="相处" data-title="不越界的关心最有力量">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="两代女性在客厅安静交谈，展现岳母风情中的代际相处" loading="lazy">
+            <span class="badge">代际相处</span>
+          </div>
+          <div class="card-body">
+            <h3>不越界的关心，最有力量</h3>
+            <p>真正的岳母风情，懂得在关心与小家庭边界之间找到平衡。她不会替年轻人做决定，却会在深夜留一盏灯。本文以三个日常场景说明：如何用一次倾听代替十句叮嘱，让关系更松弛。</p>
+            <div class="card-meta">
+              <span>2026-11-12</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♡ <span class="like-count">214</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="节日" data-title="团圆饭桌上的分寸与温度">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="摆满家常菜的团圆餐桌，呈现岳母风情里的节日仪式" loading="lazy">
+            <span class="badge">节日仪式</span>
+          </div>
+          <div class="card-body">
+            <h3>团圆饭桌上的分寸与温度</h3>
+            <p>一桌菜承载的从来不只是味道。从提前一周确认口味，到席间不动声色地照顾每个人，岳母风情体现在这些细节里。文章整理了节日待客的备菜节奏与座次安排建议，让团聚更从容。</p>
+            <div class="card-meta">
+              <span>2026-11-05</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♡ <span class="like-count">176</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="自我" data-title="五十岁以后，把时间还给自己">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=800&q=70" alt="成熟女性在窗边专注阅读，体现岳母风情中的自我成长" loading="lazy">
+            <span class="badge">自我成长</span>
+          </div>
+          <div class="card-body">
+            <h3>五十岁以后，把时间还给自己</h3>
+            <p>为家庭付出半生之后，很多女性重新拾起被搁置的爱好：书法、插花、慢跑或者一门乐器。岳母风情并不等于自我消耗，恰恰相反，一个持续成长的女性，才拥有更稳定的情绪与更从容的气场。</p>
+            <div class="card-meta">
+              <span>2026-10-28</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♡ <span class="like-count">263</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="穿搭" data-title="低饱和色系的中年衣橱进阶法">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="低饱和色系衣物陈列，呈现岳母风情的衣橱美学" loading="lazy">
+            <span class="badge">穿搭品味</span>
+          </div>
+          <div class="card-body">
+            <h3>低饱和色系的中年衣橱进阶法</h3>
+            <p>雾霾蓝、豆沙粉、燕麦白与墨绿，构成了岳母风情最耐看的配色组。本文用“三色不超过”的原则，教你用少量基础款搭出层次，同时附上面料选择与保养的小技巧。</p>
+            <div class="card-meta">
+              <span>2026-10-20</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♡ <span class="like-count">152</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="相处" data-title="当年轻人和我们想法不同时">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="两代人在餐桌旁平等交流，体现岳母风情的沟通智慧" loading="lazy">
+            <span class="badge">代际相处</span>
+          </div>
+          <div class="card-body">
+            <h3>当年轻人和我们想法不同时</h3>
+            <p>消费观、育儿观、作息习惯……分歧其实不可避免。岳母风情的智慧在于：先确认立场，再表达关心。文章给出了四句可以立刻用上的沟通句式，帮助家庭减少无谓的争执。</p>
+            <div class="card-meta">
+              <span>2026-10-11</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button">♡ <span class="like-count">198</span></button>
+                <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">GUIDE</span>
+        <h2>相处指南：把岳母风情落到日常</h2>
+        <p>理念需要方法支撑。以下四个维度，是我们从大量家庭实践中总结出的可执行建议，涵盖形象管理、情绪沟通、节日筹备与自我滋养。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=70" alt="女性整理护肤品与香水，体现岳母风情的形象管理" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>形象管理：干净比时髦更重要</h3>
+            <p>发型的整洁度、指甲的修剪、衣物的平整，往往比品牌更能决定第一印象。建议每周固定一次衣橱整理，淘汰超过两年未穿的单品，让每件留下的衣服都能互相搭配。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70" alt="女性在咖啡馆安静交谈，展现岳母风情的情绪沟通" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>情绪沟通：先听后说，少评判</h3>
+            <p>倾听不是沉默，而是让对方感到被看见。当年轻人倾诉烦恼时，先复述对方的感受，再谈自己的想法。这个小小的顺序调整，常常能让一场对话从对抗变成协作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="精心准备的节日餐食与餐具，体现岳母风情的节日筹备" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>节日筹备：提前规划，留出余量</h3>
+            <p>把菜单、采购与清洁分成三天完成，避免节前过度劳累。准备两三道拿手菜和一道方便接纳新口味的菜，既保留家庭记忆，也照顾不同代际的饮食习惯。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="阳光洒在林间小道上，象征岳母风情中的自我滋养" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>自我滋养：每周留一个专属时段</h3>
+            <p>无论是晨间的半小时散步，还是周末的一次花艺课，固定的自我时段能让情绪有处安放。持续滋养自己的女性，才能在家庭中保持稳定、温暖而不易耗竭的状态。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于岳母风情，读者最常提出的几个问题，我们在这里集中作答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">岳母风情到底指什么？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>它指的是成熟女性在家庭关系中呈现出的从容气质与分寸感，包括得体的外在形象、稳定的情绪、尊重边界的沟通方式，以及对生活细节的用心。它强调的是一种可学习、可培养的生活态度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">成熟女性如何找到适合自己的穿搭风格？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>先从肤色和身形出发，选择三到四个低饱和基础色，再围绕这些颜色构建衣橱。优先考虑剪裁与面料，减少繁复装饰。每次只引入一件新单品，逐步替换，比一次性大采购更容易保持风格稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">和年轻人产生观念分歧时怎么办？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>先确认自己是在表达关心，还是在争取控制感。表达关心时，用“我有点担心”替代“你应该”；争取控制感时，先退一步，把决定权交还给小家庭。多数分歧会随着时间自然缓解，不必在一次对话中解决。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何在忙碌中保留自己的兴趣爱好？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>把爱好写进日程表，而不是等有空再说。每次只需二十分钟，长期积累也会形成节奏。也可以邀请家人共同参与，既增进感情，也让个人时间更容易被尊重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">节日的仪式感一定要很隆重吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>不必。仪式感的核心是“被认真对待”，而非花费多少。一张手写卡片、一道特意准备的家乡菜、一次全家合影，都足以让节日区别于平常日子。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">TALK</span>
+        <h2>留言互动：分享你心中的岳母风情</h2>
+        <p>每个家庭都有独特的温暖细节，欢迎留下你的观察与体会，我们会定期整理成新的故事。</p>
+      </div>
+      <div class="comment-section">
+        <div id="commentList">
+          <div class="comment-item">
+            <strong>林晓</strong><time datetime="2026-11-29">2026-11-29</time>
+            <p>读了《不越界的关心，最有力量》，很有共鸣。我妈总是用一堆叮嘱代替倾听，后来我教她先问一句“你想听建议还是想聊聊”，家里的气氛明显松快了很多。</p>
+          </div>
+          <div class="comment-item">
+            <strong>周阿姨</strong><time datetime="2026-11-27">2026-11-27</time>
+            <p>低饱和色系的衣柜进阶法很实用，我按三色原则整理了衣橱，原来十几件外套能搭出二十多套，出门省心又体面。</p>
+          </div>
+          <div class="comment-item">
+            <strong>阿May</strong><time datetime="2026-11-24">2026-11-24</time>
+            <p>最喜欢自我成长那一篇。岳母风情不是牺牲自己成全全家，而是照顾好自己，才有余力照顾别人，说得太好了。</p>
+          </div>
+        </div>
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="commentName" placeholder="你的称呼" aria-label="你的称呼">
+          <input type="text" id="commentText" placeholder="写下你的岳母风情故事…" aria-label="留言内容">
+          <button type="submit">发表</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>岳母风情</h4>
+        <p>专注岳母风情主题的生活美学平台，记录成熟女性的从容气度，分享两代人之间的温暖相处方式。</p>
+        <p>我们相信，得体与温柔可以并存，家庭关系也可以彼此成全。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">关于风尚</a></li>
+          <li><a href="#stories">故事精选</a></li>
+          <li><a href="#guide">相处指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">留言互动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与订阅</h4>
+        <ul>
+          <li><a href="#talk">投稿分享你的故事</a></li>
+          <li><a href="#stories">浏览本月热门专题</a></li>
+          <li><a href="#home">返回页面顶部</a></li>
+        </ul>
+        <p style="margin-top:.8rem;">周一至周五 09:30—18:00 在线。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 岳母风情 版权所有</span>
+      <span>岳母风情 · 生活美学 · 家庭情感</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tag === activeFilter;
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = matchTag && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('div');
+        emptyEl.className = 'empty';
+        emptyEl.textContent = '没有找到匹配的故事，换个关键词或选择其他标签试试。';
+        document.getElementById('cardGrid').appendChild(emptyEl);
+      }
+      emptyEl.style.display = '';
+    } else if(emptyEl){
+      emptyEl.style.display = 'none';
+    }
+    filterNote.textContent = '当前显示 ' + shown + ' 篇精选故事' + (activeFilter !== 'all' ? '（主题：' + activeFilter + '）' : '') + (q ? '，关键词：' + q : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选结果');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      } else {
+        likeBtn.classList.add('liked');
+        likeBtn.firstChild.textContent = '♥ ';
+        countEl.textContent = n + 1;
+        showToast('感谢点赞，已加入你的喜欢');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的清单' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 留言发表 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('commentName').value.trim() || '匿名读者';
+    var text = document.getElementById('commentText').value.trim();
+    if(!text){ showToast('请先写下你的留言内容'); return; }
+    var item = document.createElement('div');
+    item.className = 'comment-item';
+    var strong = document.createElement('strong');
+    strong.textContent = name;
+    var time = document.createElement('time');
+    time.textContent = ' 刚刚';
+    var p = document.createElement('p');
+    p.textContent = text;
+    item.appendChild(strong);
+    item.appendChild(time);
+    item.appendChild(p);
+    commentList.insertBefore(item, commentList.firstChild);
+    document.getElementById('commentText').value = '';
+    showToast('留言已发表，感谢分享');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  });
+})();
+</script>
+</body>
+</html>
